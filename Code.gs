@@ -4,7 +4,7 @@
  * 4) مقدار KEY را به یک رمز دلخواه (بلند و سخت) تغییر دهید.
  * 5) Deploy > New deployment > Web app  (Execute as: Me — Who has access: Anyone)
  */
-const KEY = 'CHANGE_ME_TO_A_LONG_SECRET';
+const KEY = 'Morte134121';
 const CHUNK = 40000;
 
 function out_(o) {
